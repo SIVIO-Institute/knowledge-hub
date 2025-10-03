@@ -1,0 +1,44 @@
+{
+  "kind": "collectionType",
+  "collectionName": "featured_slides",
+  "info": {
+    "singularName": "featured-slide",
+    "pluralName": "featured-slides",
+    "displayName": "featured-slides"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "overview": {
+      "type": "richtext",
+      "required": true
+    },
+    "thumbnail": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "callToAction": {
+      "type": "string",
+      "required": true
+    },
+    "secondaryCallToAction": {
+      "type": "string",
+      "required": true
+    },
+    "secondaryCallToActionLink": {
+      "type": "string"
+    }
+  }
+}

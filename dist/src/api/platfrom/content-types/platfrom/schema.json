@@ -1,0 +1,37 @@
+{
+    "kind": "collectionType",
+    "collectionName": "platfroms",
+    "info": {
+        "singularName": "platfrom",
+        "pluralName": "platfroms",
+        "displayName": "platfroms"
+    },
+    "options": {
+        "draftAndPublish": true
+    },
+    "pluginOptions": {},
+    "attributes": {
+        "name": {
+            "type": "string",
+            "required": true
+        },
+        "url": {
+            "type": "string",
+            "required": true
+        },
+        "image": {
+            "type": "media",
+            "multiple": true,
+            "required": true,
+            "allowedTypes": [
+                "images",
+                "files",
+                "videos",
+                "audios"
+            ]
+        },
+        "order": {
+            "type": "biginteger"
+        }
+    }
+}

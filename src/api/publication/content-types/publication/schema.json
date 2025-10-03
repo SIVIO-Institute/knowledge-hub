@@ -1,0 +1,106 @@
+{
+  "kind": "collectionType",
+  "collectionName": "publications",
+  "info": {
+    "singularName": "publication",
+    "pluralName": "publications",
+    "displayName": "publications"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "Cover_Image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "file": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "date_published": {
+      "type": "date",
+      "required": true
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "title"
+    },
+    "Subtitle": {
+      "type": "string"
+    },
+    "References": {
+      "type": "richtext"
+    },
+    "Centre": {
+      "type": "enumeration",
+      "required": true,
+      "enum": [
+        "Philanthropy_and_Communities",
+        "Economic_Development_and_Livelihoods",
+        "Civic_Engagement"
+      ]
+    },
+    "Summary": {
+      "type": "richtext"
+    },
+    "authors": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::author.author"
+    },
+    "Type_of_enumeration": {
+      "type": "enumeration",
+      "required": true,
+      "enum": [
+        "Report ",
+        "PolicyBrief ",
+        "Book ",
+        "Blog ",
+        "Dataset"
+      ]
+    },
+    "type_of_publication": {
+      "type": "enumeration",
+      "enum": [
+        "Report",
+        "Policy Brief",
+        "Book",
+        "Blog",
+        "Dataset"
+      ]
+    },
+    "DOI_link": {
+      "type": "string",
+      "required": true
+    },
+    "Audio_Upload": {
+      "type": "media",
+      "multiple": true,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}

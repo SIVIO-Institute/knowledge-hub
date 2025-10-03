@@ -1,0 +1,55 @@
+{
+    "kind": "collectionType",
+    "collectionName": "teams",
+    "info": {
+        "singularName": "team",
+        "pluralName": "teams",
+        "displayName": "team"
+    },
+    "options": {
+        "draftAndPublish": true
+    },
+    "pluginOptions": {},
+    "attributes": {
+        "name": {
+            "type": "string",
+            "required": true
+        },
+        "title": {
+            "type": "string",
+            "required": true
+        },
+        "authors": {
+            "type": "relation",
+            "relation": "oneToOne",
+            "target": "api::author.author"
+        },
+        "image": {
+            "type": "media",
+            "multiple": false,
+            "allowedTypes": [
+                "images",
+                "files",
+                "videos",
+                "audios"
+            ]
+        },
+        "linkedin": {
+            "type": "string"
+        },
+        "slug": {
+            "type": "uid"
+        },
+        "order": {
+            "type": "integer"
+        },
+        "bio": {
+            "type": "richtext"
+        },
+        "author": {
+            "type": "relation",
+            "relation": "oneToOne",
+            "target": "api::team.team"
+        }
+    }
+}

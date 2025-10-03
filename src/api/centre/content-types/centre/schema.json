@@ -1,0 +1,18 @@
+{
+  "kind": "collectionType",
+  "collectionName": "centres",
+  "info": {
+    "singularName": "centre",
+    "pluralName": "centres",
+    "displayName": "Centres"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    }
+  }
+}
